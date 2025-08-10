@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Furniture website</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+</head>
+<style>
+
+
+ @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif; 
+}
+body{
+    background-color:white ;
+    color:black;
+    }
+    .navbar{
+    position: sticky !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color:white;
+    padding:10px 15px;
+    margin-bottom: 0;
+
+}
+.logo-container{
+    display: flex;
+    align-items: center;
+}
+.logo{
+    width:50px;
+    height:50px;
+    border-radius: 50%;
+    margin-left: 8px;
+}
+.brand{
+    color: black;
+    font-size: 25px;
+    font-weight: 600;
+    padding:10px 20px;
+
+}
+.nav-link{
+    display: flex;
+    list-style: none;
+    
+
+}
+.nav-link li{
+  
+    margin-top: 13px;
+    font-size: 19px;  
+    font-weight: bold; 
+}
+.nav-link li a{
+     text-decoration: none;
+      color:black;
+      margin-right: 60px;
+}
+.nav-link .home{
+    color:chocolate;
+
+
+}
+.search-bar{
+    
+    position: relative;
+    display: inline-block;
+    
+
+}
+.search-bar input{ 
+    background: #d99c7a;
+    padding-left: 30px;
+    border-radius: 10px;
+    border: none;
+    padding: 10px 40px;
+    color: black;
+    font-weight: 500;
+}
+.search-bar i{
+    position: absolute;
+    top:50%;
+     right: 20px;
+     transform: translateY(-50%); 
+     color:black;
+     font-size: 20px;
+}
+.account-icon{
+    color:black;
+    margin-right:70px;
+    font-size: 20px;
+    width:30px;
+    height:30px;
+    border-radius: 50%;
+    border:1px solid black;
+    
+}
+.cart i{
+    font-size: 30px;
+    
+}
+.kitchen{
+    color:white;
+}
+.account i{
+    font-size: 30px;
+    margin-right: 10px;
+}
+.banner{
+    position: relative;
+    background: url(images/bed2.jpg);
+    background-size:cover;
+    background-position: center;
+    height:500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    border-radius: 10px;
+    width:100%;
+}
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+.gallery img{
+    width:100%;
+    height:300px;
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+@media(max-width:768px){
+    .gallery{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+@media (max-width:480px){
+    .gallery{
+        grid-template-columns: 1fr;
+    }
+}
+.project , .project1{
+    font-size: 20px;
+    font-weight: 700;
+}
+.kitchen-image img{
+    width:100%;
+    height: 100vh;
+    border-radius: 10px;
+}
+.after ul{
+    list-style: inside;
+    padding-left: 20px;
+    margin:0;
+    
+}
+.after ul li{
+         align-items: center;
+         margin-bottom: 10px;
+         font-weight: 500;
+}
+.kitchen-images img{
+     width:100%;
+    height: 100vh;
+    border-radius: 10px;
+}
+.footer {
+      background-color: #fff;
+      padding: 40px 0 20px;
+      border-top: 1px solid #ddd;
+      margin-top: 50px;
+    }
+    footer h5 {
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+    footer a {
+      text-decoration: none;
+      color: gray;
+      display: block;
+      margin-bottom: 8px;
+    }
+    footer a:hover {
+      color: black;
+    }
+    .footer-logo img {
+      width: 50px;
+      height: auto;
+    }
+    .social-icons a {
+      font-size: 20px;
+      margin-right: 10px;
+      color: gray;
+    }
+    .social-icons a:hover {
+      color: black;
+    }
+    .store-buttons img {
+      height: 40px;
+    }
+    
+  .social .google{
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 15px 20px;
+    
+    
+  }
+  .social .apple{
+    border: 1px solid black;
+    border-radius: 20px;
+    padding:15px 20px;
+    
+  }
+.social{
+    gap:20px;
+}
+.column1{
+    /* gap:30px;  */
+     padding:30px 40px; 
+    margin:18px; 
+}
+.nav-link li a:hover{
+    color:chocolate;
+}
+
+</style>
+<body>
+  <div class="navbar">
+    <img src="logo (2).png" alt="logo" class="logo">
+    <span class="brand">Edge Craft</span>
+
+    <ul class="nav-link">
+      <li><a href="index.html" class="home">Home</a></li>
+      <li><a href="shop.html" class="shop">Shop</a></li>
+      <li><a href="about.html" class="aboutus">AboutUs</a></li>
+      <li><a href="contact.html" class="contact">Contact</a></li>
+      <li><a href="gallery.html" class="gallery">Gallery</a></li>
+    </ul>
+    <div class="search-bar">
+      <input type="text" placeholder="search here..." />
+      <i class='bx bx-search-alt-2'></i>
+    </div>
+    <div class="cart">
+      <!-- <i class='bx bx-cart'></i> -->
+          <a href="cart.html"><i class='bx bx-cart'></i></a>
+    </div>
+    <!-- <div class="account">
+      <i class='bx bxs-user-circle'></i>
+    </div> -->
+       <!-- User Icon Dropdown -->
+<div class="dropdown">
+    <a class="user-icon" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+        <i class="bi bi-person-circle"></i> <!-- Bootstrap icon -->
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end">
+        <li><a class="dropdown-item" href="cart.html">MY ORDER</a></li>
+        <li><a class="dropdown-item" href="order.html">ORDER TRACKING</a></li>
+        <li><a class="dropdown-item" href="sign.html">SIGN IN</a></li>
+    </ul>
+</div>
+    </div>
+    <div class="banner">
+        <h1>YOUR HOME.YOUR DESIGN</h1>
+
+    </div>
+    <h2 class="text-center mt-4 mb-2">ACTUAL PROJECT PHOTOGRAPHS</h2>
+    <h3 class="text-center mt-3 mb-5">FURNITURE GALLERY</h3>
+   <div class="gallery">
+    <img src="images/din bg.jpg" alt="images" >
+    <img src="images/kit4.jpg" alt="images" >
+    <img src="images/liv5.jpg" alt="images" >
+    <img src="images/bed2.jpg" alt="images" >
+    <img src="images/ofc 3.jpg" alt="images" >
+    <img src="images/kit6.jpg" alt="images" >
+    <img src="images/din 4.jpg" alt="images" >
+    <img src="images/ofc bg.jpg" alt="images" >
+    <img src="images/bed3.jpg" alt="images" >
+
+   </div>
+   <div class="container">
+   <section class="project">
+    <h2 class="text-center mt-5">PROJECT WISE GALLERY</h2>
+<h3 class="text-center mt-4">Before</h3>
+<p class="text-center">A genetic factory-made kitchen island with limited storage,flat laminate surface and<br>
+no space for seating,plain,utilitarian design in mdf with synthetic veneer.</p>
+</section>
+<section class="project1">
+    <h2 class="text-center">Client Request</h2>
+    <p class="text-center">"we want a solid wood kitchen island that adds warmth to our kitchen,include drawers,open<br>
+    shelving,bar seating for 3 and a butcher block top".</p>
+</section>
+   </div>
+   <div class="container">
+    <section class="kitchen-image">
+        <img src="images/kitchen1 (2).jpg" alt="image 1">
+    </section>
+    <div class="after mt-5">
+        <h3 class="text-center mb-3">After</h3>
+        <h5 class="text-center mb-3">A handcrafted solid oak kitchen island with:</h5>
+        
+        <ul class="text-center mb-5">
+            <li class="text-center">Custom dimension to perfect fit the kitchen layout.</li>
+            <li>A thick butcher block counter top with a foodsafe finish</li>
+            <li>soft close drawer for utensils and storage.</li>
+             <li>Open shelves for cookware and display</li>
+             <li>Extended overhang with bar seating for 3</li>
+             <li>A warm natural matte finish that enchance wood grain.</li>
+             <li>Optional hidden powers outlet for added functionality</li>
+
+        </ul>
+    
+
+    </div>
+
+    <div class="kitchen-images">
+        <img src="images/kit 3.jpg" alt="kitchen">
+    </div>
+   </div>
+    <!-- Footer -->
+<footer>
+  <div class="container mt-5 ">
+    
+      <!-- Logo and Company Name -->
+      <div class="col-md-3 footer-logo d-flex align-items-center mb-4 mb-md-0">
+        <img src="logo (2).png" alt="EdgeCraft" class="logo">
+        <div class="ms-3">
+          <h5 class="mb-0 fw-bold">EDGECRAFT</h5>
+          <small>2025 Edgecraft Limited</small>
+        </div>
+      </div>
+
+      <!-- Links -->
+       <div class=" row mt-4 align-items-center">
+      <div class=" column1 col-md-2 ">
+        <h5>Company</h5>
+        <a href="#">About us</a>
+        <a href="#">Edgecraft corporate</a>
+        <a href="#">Careers</a>
+        <a href="#">Team</a>
+      </div>
+
+      <div class=" column1 col-md-2">
+        <h5>Contact us</h5>
+        <a href="#">Help & Support</a>
+        <a href="#">Partner with us</a>
+        <a href="#">Ride with us</a>
+      </div>
+
+      <div class="column1 col-md-2">
+        <h5>Available in</h5>
+        <a href="#">Coimbatore</a>
+        <a href="#">Bengaluru</a>
+        <a href="#">Chennai</a>
+        <a href="#">Kolkata</a>
+      </div>
+
+      <div class=" column1 col-md-2">
+        <h5>Legal</h5>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Cookie policy</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+
+      <div class="column1 col-md-2">
+        <h5>Info</h5>
+        <a href="#">Location</a>
+        <a href="#">Email</a>
+        <a href="#">Social Media</a>
+        <div class="social-icons mt-2 d-flex">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- App Download Section -->
+    <div class="row mt-4 align-items-center">
+      <div class="col-md-6">
+        <p class="mb-0">For better experience, download the app now</p>
+      </div>
+      <div class="social col-md-6 d-flex store-buttons ">
+        <div class="google">
+        <a href="#"><img src="googleplay.png" alt="Google Play" class="me-2">Get it on Googleplay</a>
+        </div>
+        <div class="apple">
+        <a href="#"><img src="apple.png">Download on the app store</a>
+        </div>
+      </div>
+    </div>
+
+   </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+</body>
+</html>
+    

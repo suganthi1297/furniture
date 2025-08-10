@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Furniture website</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<style>
+     @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif; 
+}
+body{
+    background-color:white ;
+    color:black;
+}
+.navbar{
+    position: sticky !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color:white;
+    padding:10px 15px;
+    margin-bottom: 0;
+
+}
+.logo-container{
+    display: flex;
+    align-items: center;
+}
+.logo{
+    width:50px;
+    height:50px;
+    border-radius: 50%;
+    margin-left: 8px;
+}
+.brand{
+    color: black;
+    font-size: 25px;
+    font-weight: 600;
+    padding:10px 20px;
+
+}
+.nav-link{
+    display: flex;
+    list-style: none;
+    
+
+}
+.nav-link li{
+  
+    margin-top: 13px;
+    font-size: 19px;  
+    font-weight: bold; 
+}
+.nav-link li a{
+     text-decoration: none;
+      color:black;
+      margin-right: 60px;
+}
+.nav-link .home{
+    color:chocolate;
+
+
+}
+.nav-link li a:hover{
+    color:chocolate;
+}
+.search-bar{
+    
+    position: relative;
+    display: inline-block;
+    
+
+}
+.search-bar input{ 
+    background: #d99c7a;
+    padding-left: 30px;
+    border-radius: 10px;
+    border: none;
+    padding: 10px 40px;
+    color: black;
+    font-weight: 500;
+}
+.search-bar i{
+    position: absolute;
+    top:50%;
+     right: 20px;
+     transform: translateY(-50%); 
+     color:black;
+     font-size: 20px;
+}
+.account-icon{
+    color:black;
+    margin-right:70px;
+    font-size: 20px;
+    width:30px;
+    height:30px;
+    border-radius: 50%;
+    border:1px solid black;
+    
+}
+.cart i{
+    font-size: 30px;
+    
+}
+.kitchenbg{
+    background:url(images/kit1.jpg);
+    background-size: cover;
+     background-position: center;
+    height: 500px;
+}
+.happy{
+    line-height: 2;
+}
+.bed-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+    gap:30px;
+}
+.text p{
+    line-height: 2;
+}
+.bed-image img{
+    width: 500px;
+    height: 400px;
+    border-radius: 7px;
+    margin-left: 30px;
+}
+@media (max-width: 992px) {
+    .bed-container {
+        gap: 15px;
+    }
+    .bed-container .text {
+        font-size: 15px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .bed-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .bed-container .text {
+        font-size: 14px;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+    .bed-container {
+        padding: 10px;
+    }
+    .bed-container .text {
+        font-size: 13px;
+    }
+}
+.kitchen-container{
+     display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+    gap:30px;
+
+}
+.kitchen-image img{
+      width: 500px;
+    height: 400px;
+    border-radius: 7px;
+    margin-left: 30px;
+}
+@media (max-width: 992px) {
+    .kitchen-container {
+        gap: 15px;
+    }
+    .kitchen-container .text {
+        font-size: 15px;
+    }
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+    .kitchen-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .kitchen-container .text {
+        font-size: 14px;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+    .kitchen-container {
+        padding: 10px;
+    }
+    .kitchen-container .text {
+        font-size: 13px;
+    }
+}
+.team {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.team p{
+    font-size: 20px;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.women {
+    width: 300px;
+    height: 200px;
+    box-shadow: 0 8px 10px rgba(0, 0, 0, 0.7);
+    border-radius: 9px;
+}
+
+.cards h4,
+.cards p{
+
+display: block;
+width: 100%;
+/* margin: 3px 0; Adds spacing between lines */
+clear: both;
+}
+.cards p{
+    /* margin-bottom: 10px; */
+    line-height: 1.5;
+    font-size: 18px;
+}
+.cards h4{
+     line-height: 1.5;
+}
+.customer{
+    font-size: 18px;
+    line-height: 2;
+}
+@media (max-width: 992px) {
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    .women {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* For mobile devices (1 card per row) */
+@media (max-width: 768px) {
+    .card-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    .women {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* Extra small devices */
+@media (max-width: 480px) {
+    .cards h4 {
+        font-size: 16px;
+    }
+    .cards p {
+        font-size: 14px;
+    }
+}
+.footer {
+      background-color: #fff;
+      padding: 40px 0 20px;
+      border-top: 1px solid #ddd;
+      margin-top: 50px;
+    }
+    footer h5 {
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+    footer a {
+      text-decoration: none;
+      color: gray;
+      display: block;
+      margin-bottom: 8px;
+    }
+    footer a:hover {
+      color: black;
+    }
+    .footer-logo img {
+      width: 50px;
+      height: auto;
+    }
+    .social-icons a {
+      font-size: 20px;
+      margin-right: 10px;
+      color: gray;
+    }
+    .social-icons a:hover {
+      color: black;
+    }
+    .store-buttons img {
+      height: 40px;
+    }
+    
+  .social .google{
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 15px 20px;
+    
+    
+  }
+  .social .apple{
+    border: 1px solid black;
+    border-radius: 20px;
+    padding:15px 20px;
+    
+  }
+.social{
+    gap:20px;
+}
+.column1{
+    /* gap:30px;  */
+     padding:30px 40px; 
+    margin:18px; 
+}
+
+/* Tablet view */
+@media (max-width: 992px) {
+    .footer > div {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+    }
+    .column1 {
+        flex: 1 1 45%;
+        margin: 10px;
+        padding: 20px;
+    }
+    .social {
+        justify-content: center;
+    }
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+    .footer > div {
+        flex-direction: column;
+        align-items: center;
+    }
+    .column1 {
+        flex: 1 1 100%;
+        max-width: 300px;
+        text-align: center;
+        padding: 15px;
+        margin: 5px 0;
+    }
+    .social {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+    .social .google,
+    .social .apple {
+        width: 200px;
+        text-align: center;
+    }
+}
+
+/* Extra small mobile view */
+@media (max-width: 480px) {
+    footer h5 {
+        font-size: 18px;
+    }
+    footer a {
+        font-size: 14px;
+    }
+    .social .google,
+    .social .apple {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+}
+
+</style>
+<body>
+    <body>
+  <div class="navbar">
+    <img src="logo (2).png" alt="logo" class="logo">
+    <span class="brand">Edge Craft</span>
+
+    <ul class="nav-link">
+      <li><a href="index.html" class="home">Home</a></li>
+      <li><a href="shop.html" class="shop">Shop</a></li>
+      <li><a href="about.html" class="aboutus">AboutUs</a></li>
+      <li><a href="contact.html" class="contact">Contact</a></li>
+      <li><a href="gallery.html" class="gallery">Gallery</a></li>
+    </ul>
+    <div class="search-bar">
+      <input type="text" placeholder="search here..." />
+      <i class='bx bx-search-alt-2'></i>
+    </div>
+    <div class="cart">
+       <a href="cart.html"><i class='bx bx-cart'></i></a>
+    </div>
+    <div class="dropdown">
+    <a class="user-icon" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+        <i class="bi bi-person-circle"></i> <!-- Bootstrap icon -->
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end">
+        <li><a class="dropdown-item" href="cart.html">MY ORDER</a></li>
+        <li><a class="dropdown-item" href="order.html">ORDER TRACKING</a></li>
+        <li><a class="dropdown-item" href="sign.html">SIGN IN</a></li>
+    </ul>
+</div>
+    </div>
+    <div class="kitchenbg">
+
+    </div>
+</body>
+<div class="container">
+<header class="text-center mt-5">
+    <h1>WELCOME TO EDGECRAFT</h1>
+    <h6>#BringHappinessinside</h6>
+    <p class="happy">EdgeCraft Pvt. Ltd. (Formerly known as JM Lifestyle Interior Projects Pvt. Ltd.) is the largest and most reliable home interior design company in Navi Mumbai, Hyderabad, Pune, Bangalore, Kerala, Mysore, Chennai, Nagercoil, Coimbatore, Madurai & Mangalore with more than 1400+ employees. It is one of the prominent names in 100% customized furniture and modular kitchens. Here, the manufacturer deals directly with clients, avoiding all intermediaries and thus reducing costs. Durability of products, systematic procedure for work and teamwork of highly efficient people make this firm the best in the industry. Contemporary designs and creative space plans by professionals ensure elegant home furnishing.
+
+This way, the company is able to meet the expectations of clients since its inception in the year 2004.</p>
+</header>
+<div class="bed-container">
+    <div class="text">
+        <p>At edgecraft,we believe furniture should be as unique as the
+        people who use it.That why we specialize in customizable,
+    handcrafted furniture that brings your vision to life-down to
+the finest details.wheather your desinging a bold statement<br>
+piece or tailoring your space with functionality in your mind.were
+here to build furniture that fits your style,your space and your story</p>
+    </div>
+    <div class="bed-image">
+        <img src="images/bed1.jpg" alt="bed">
+    </div>
+</div>
+<div class="kitchen-container">
+    <div class="kitchen-image">
+        <img src="images/kit 2.jpg" alt="kitchen">
+    </div>
+    <div class="text">
+        <p>Founded on a passion for craftmanship and innovation,Edgecraft
+            blends the traditional techniques with modern design to
+            create furniture stands out for its quality handcrafted furniture that brings your vision to life-down to
+the finest details.wheather your desinging a bold statement, offering prsonalized solution for homes,offices and commercial spaces.from finshing spaces to adjusting dimensions.
+        </p>
+    </div>
+</div>
+</div>
+<div class="container">
+  <header class="team">
+    <h2 class="text-center mt-5">The Team</h2>
+    <p class="text-center mt-3 mb-5">Our team is made up of passionate dedicate to providing top-notch furniture and exceptional customer service.<br>
+    with a blend of design expertise and craftmanship,we work tirelessly to bring the best in style,comfort and quality</p>
+</header>
+    <div class="card-container">
+      
+        <div class="cards">
+          <img src="images/women.jpg" alt="women" class="women">
+          <h4 class="text-center">Jon Mosely</h4>
+          <p class="text-center">sales-consultant</p>
+        </div>
+        <div class="cards">
+          <img src="images/man1.jpg" alt="women" class="women">
+          <h4 class="text-center"> Tom cruise</h4>
+          <p class="text-center">Manager</p>
+        </div>
+        <div class="cards">
+          <img src="images/man2.jpg" alt="women" class="women">
+          <h4 class="text-center">Jhonny deep</h4>
+          
+          <p class="text-center">Finance manager</p>
+        </div>
+      </div>
+      <div class="container">
+      <div class="customer">
+        <h2 class="text-center mb-3"> Customer support & After sales service</h2>
+        <p>We understand and ensure durable furniture for each client and maintain a long term relationship. Being the top interior designers and contractors, we are committed to provide exceptional service to our clients. Our products come with a 10-year warranty. In addition, our dedicated customer care department provides reliable, consistent customer care service making it easy for clients to contact us in case of any questions, comments, or concerns. It is through professionalism and teamwork that we are able to provide the best quality interiors, furnishing, and after-sales service. Our attitude in customer service helps us maintain the reputation of the most reliable home interior design company in India.
+
+        </p>
+      </div>
+    
+</div>
+  <!-- Footer -->
+<footer>
+  <div class="container mt-5 ">
+    
+      <!-- Logo and Company Name -->
+      <div class="col-md-3 footer-logo d-flex align-items-center mb-4 mb-md-0">
+        <img src="logo (2).png" alt="EdgeCraft" class="logo">
+        <div class="ms-3">
+          <h5 class="mb-0 fw-bold">EDGECRAFT</h5>
+          <small>2025 Edgecraft Limited</small>
+        </div>
+      </div>
+
+      <!-- Links -->
+       <div class=" row mt-4 align-items-center">
+      <div class=" column1 col-md-2 ">
+        <h5>Company</h5>
+        <a href="#">About us</a>
+        <a href="#">Edgecraft corporate</a>
+        <a href="#">Careers</a>
+        <a href="#">Team</a>
+      </div>
+
+      <div class=" column1 col-md-2">
+        <h5>Contact us</h5>
+        <a href="#">Help & Support</a>
+        <a href="#">Partner with us</a>
+        <a href="#">Ride with us</a>
+      </div>
+
+      <div class="column1 col-md-2">
+        <h5>Available in</h5>
+        <a href="#">Coimbatore</a>
+        <a href="#">Bengaluru</a>
+        <a href="#">Chennai</a>
+        <a href="#">Kolkata</a>
+      </div>
+
+      <div class=" column1 col-md-2">
+        <h5>Legal</h5>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Cookie policy</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+
+      <div class="column1 col-md-2">
+        <h5>Info</h5>
+        <a href="#">Location</a>
+        <a href="#">Email</a>
+        <a href="#">Social Media</a>
+        <div class="social-icons mt-2 d-flex">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- App Download Section -->
+    <div class="row mt-4 align-items-center">
+      <div class="col-md-6">
+        <p class="mb-0">For better experience, download the app now</p>
+      </div>
+      <div class="social col-md-6 d-flex store-buttons ">
+        <div class="google">
+        <a href="#"><img src="googleplay.png" alt="Google Play" class="me-2">Get it on Googleplay</a>
+        </div>
+        <div class="apple">
+        <a href="#"><img src="apple.png">Download on the app store</a>
+        </div>
+      </div>
+    </div>
+
+   </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>
